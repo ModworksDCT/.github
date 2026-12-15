@@ -8,7 +8,7 @@ Tools and mods for **DataCenter Tycoon**, made by players for players.
 
 | | Project | For |
 |---|---|---|
-| 🧰 | **[ModRack Launcher](https://github.com/MajinBarx/DCT-Launcher)** | **Players.** Installs mod support, gets and updates mods, profiles, save backups. One `.exe`, no setup. |
+| 🧰 | **[ModRack Launcher](https://github.com/ModworksDCT/DCT-Launcher)** | **Players.** Installs mod support, gets and updates mods, profiles, save backups. One `.exe`, no setup. |
 | ⚙️ | **[DCT ModKit](https://github.com/ModworksDCT/DCTModKit)** | **Modders.** The mod interface on top of UE4SS: JSON tweaks, new parts and buildables, Lua, code patches. |
 | 📦 | **[DCT Mods](https://github.com/ModworksDCT/DCT-Mods)** | **Everyone.** Ready-made mods and the list of approved community projects the launcher shows. |
 | 🌳 | **[Outdoor Area](https://github.com/ModworksDCT/DCT-OutdoorArea)** | **Players.** A yard behind the hall for power equipment, co-op ready. |
@@ -17,7 +17,7 @@ Tools and mods for **DataCenter Tycoon**, made by players for players.
 
 **Playing with mods**
 
-1. Download `ModRack-Launcher.exe` from the [latest release](https://github.com/MajinBarx/DCT-Launcher/releases/latest).
+1. Download `ModRack-Launcher.exe` from the [latest release](https://github.com/ModworksDCT/DCT-Launcher/releases/latest).
 2. Start it and choose **Install mod support**.
 3. Pick mods under **Get mods**.
 
