@@ -11,7 +11,7 @@ Tools and mods for **DataCenter Tycoon**, made by players for players.
 | 🧰 | **[ModRack Launcher](https://github.com/ModworksDCT/DCT-Launcher)** | **Players.** Installs mod support, gets and updates mods, profiles, save backups. One `.exe`, no setup. |
 | ⚙️ | **[DCT ModKit](https://github.com/ModworksDCT/DCTModKit)** | **Modders.** The mod interface on top of UE4SS: JSON tweaks, new parts and buildables, Lua, code patches. |
 | 📦 | **[DCT Mods](https://github.com/ModworksDCT/DCT-Mods)** | **Everyone.** Ready-made mods and the list of approved community projects the launcher shows. |
-| 🌳 | **[Outdoor Area](https://github.com/ModworksDCT/DCT-OutdoorArea)** | **Players.** A yard behind the hall for power equipment, co-op ready. |
+| 🏗️ | **[Area Extension](https://github.com/ModworksDCT/DCT-AreaExtension)** | **Players.** Extends the Datacenter Hall into a campus: yards for power, cooling and water, an office, a park, a lorry gate and a skyline. Formerly Outdoor Area. |
 
 ## Get started
 
