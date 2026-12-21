@@ -29,6 +29,11 @@ Needs 64-bit Windows 10 or 11 and the Steam version of the game.
 - Want your mod in the launcher? Read [how to add your repo](https://github.com/ModworksDCT/DCT-Mods/blob/main/CONTRIBUTING.md).
   Every new project is reviewed once before it is listed.
 
+## License
+
+All rights reserved, unless a project says otherwise: playing, videos and streams are always welcome, uploading our work
+again needs permission. The details are in the `LICENSE` file of each project.
+
 ## Talk to us
 
 Questions, bug reports and mod ideas: join the [Discord](https://discord.gg/hER64GVfea), or open an issue in the project it is about.
